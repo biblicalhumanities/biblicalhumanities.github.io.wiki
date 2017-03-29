@@ -1,6 +1,6 @@
 Would you like to help us create high-quality and freely licensed resources for biblical studies?  Here are ways you can help us or related projects we depend on.  We particularly need people who have one or more of the following skills: Greek, Hebrew, corpus linguistics, Web programming, copyright law.
 
-Here are some tasks to consider.  If you have ideas of your own, please let us know!
+Here are some tasks to consider.  If you have ideas of your own, please let us know! 
 
 ## Freely license the data you create
 
@@ -24,9 +24,10 @@ If you want to help us create datasets, we can manage your work, give you credit
 - *Word Classification*: Classification of words by aspect, semantic domain, wordnets, etc.
 
 
-
 ## Help us identify errors
 
-## Help with our Treebanks
+We need people to proofread datasets we are working on for morphology and lemmatization, proofread our syntactic analysis, etc. 
 
-## Help with our Morphology projects
+## Join one of our teams
+
+We have teams working on morphology, syntax, lexicons, providing our data to open source software, and producing readers to present data in different ways.  If you want to help, please get in touch!
