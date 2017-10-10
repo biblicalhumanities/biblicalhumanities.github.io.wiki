@@ -30,6 +30,8 @@ The dependency tree display obscures the original order of the words:
 
 ## PROIEL (native format)
 
+[τὸ γὰρ ἐν αὐτῇ γεννηθὲν ἐκ πνεύματός ἐστιν ἁγίου·](http://foni.uio.no:3000/sentences/47628)
+
 ![](images/matt.1.20.proiel.png)
 
 # Constituent structure
