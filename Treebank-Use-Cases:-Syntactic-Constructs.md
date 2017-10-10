@@ -1,6 +1,23 @@
 We are currently evaluating treebanks and treebank models for the Greek New Testament, looking for the best way to create and maintain a set of treebanks. We are using this page to catalog issues that we identify in displaying and querying syntactic constructs, comparing solutions taken by existing treebanks.
 
+# General requirements
+
+We want our syntax trees to satisfy the following requirements:
+
+- Easy to read
+- Easy to compare multiple interpretations of the same text
+- Presents the text in sentence order
+- Can be created and maintained with reasonable effort (either by using something that already exists or leveraging existing tools and datasets)
+- Can quickly be used to create treebanks for new editions
+- Adequately represent the relationships among sentence components
+- Easily queried using languages like XPath / XQuery
+- Easily processed using standard scripting languages and programming languages
+- Suitable for displays that are useful for Bible translation environments, such as interlinear display
+- Suitable for annotation tools
+
 # Simple sentences that should be simple
+
+# Complex sentences that should still be readable
 
 # Discontinuous Constituents
 
