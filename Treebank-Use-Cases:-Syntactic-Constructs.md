@@ -16,7 +16,9 @@ We want our syntax trees to satisfy the following requirements:
 
 # Word order
 
-At least one representation must describe the syntax while presenting the text in sentence order for both queries and display.  
+At least one representation must describe the syntax while presenting the text in sentence order for both queries and display.  Note that some of the most popular treebanks do not have this property.
+
+http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=27598
 
 # Constituent structure
 
