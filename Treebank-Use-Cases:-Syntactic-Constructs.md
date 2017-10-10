@@ -6,7 +6,6 @@ We want our syntax trees to satisfy the following requirements:
 
 - Easy to read
 - Easy to compare multiple interpretations of the same text
-- Presents the text in sentence order
 - Can be created and maintained with reasonable effort (either by using something that already exists or leveraging existing tools and datasets)
 - Can quickly be used to create treebanks for new editions
 - Adequately represent the relationships among sentence components
@@ -17,7 +16,11 @@ We want our syntax trees to satisfy the following requirements:
 
 # Word order
 
+At least one display must describe the syntax while presenting the text in sentence order.
+
 # Annotation
+
+Words, sentences, references, and intermediate structures must be able to carry IDs that can be used for annotations.
 
 # Simple sentences should be simple
 
