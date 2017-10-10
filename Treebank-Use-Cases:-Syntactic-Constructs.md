@@ -16,7 +16,11 @@ We want our syntax trees to satisfy the following requirements:
 
 # Word order
 
-At least one display must describe the syntax while presenting the text in sentence order.
+At least one representation must describe the syntax while presenting the text in sentence order for both queries and display.  
+
+# Constituent structure
+
+At least one representation must correction describe the relationships among constituents in a way that is directly accessible to queries (without using recursive algorithms).  If more than one representation is needed, all representations should be created from the same source.
 
 # Annotation
 
