@@ -15,9 +15,13 @@ We want our syntax trees to satisfy the following requirements:
 - Suitable for displays that are useful for Bible translation environments, such as interlinear display
 - Suitable for annotation tools
 
-# Simple sentences that should be simple
+# Word order
 
-# Complex sentences that should still be readable
+# Annotation
+
+# Simple sentences should be simple
+
+# Complex sentences should still be readable
 
 # Discontinuous Constituents
 
@@ -43,7 +47,3 @@ Mark.11.3 καὶ ἐάν τις ὑμῖν εἴπῃ Τί ποιεῖτε τ
 # Coordination
 
 See [https://jktauber.com/2017/05/24/comparing-analyses-herodotus/](https://jktauber.com/2017/05/24/comparing-analyses-herodotus/).
-
-# Word order
-
-# Annotation
