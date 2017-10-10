@@ -18,7 +18,13 @@ We want our syntax trees to satisfy the following requirements:
 
 At least one representation must describe the syntax while presenting the text in sentence order for both queries and display.  Note that some of the most popular treebanks do not have this property.
 
-http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=27598
+## AGNT Dependency Trees
+
+Consider the following sentence in AGNT:
+
+[τί νεώτερον , ὦ Σώκρατες , γέγονεν , ὅτι σὺ τὰς ἐν Λυκείῳ καταλιπὼν διατριβὰς ἐνθάδε νῦν διατρίβεις περὶ τὴν τοῦ βασιλέως στοάν;](http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=27598)
+
+![](images/euthyphro-agnt.1.png)
 
 # Constituent structure
 
