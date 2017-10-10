@@ -38,6 +38,8 @@ Mark.11.3 καὶ ἐάν τις ὑμῖν εἴπῃ Τί ποιεῖτε τ
 
 # Articles that govern more than one nominal
 
+Acts 4:18 καὶ καλέσαντες αὐτοὺς παρήγγειλαν τὸ καθόλου μὴ φθέγγεσθαι μηδὲ διδάσκειν ἐπὶ τῷ ὀνόματι τοῦ Ἰησοῦ.
+
 # Participles:  Supplemental
 
 # Participles: Circumstantial
