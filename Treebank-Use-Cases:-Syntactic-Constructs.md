@@ -24,9 +24,13 @@ Consider the following sentence in AGNT:
 
 [τί νεώτερον , ὦ Σώκρατες , γέγονεν , ὅτι σὺ τὰς ἐν Λυκείῳ καταλιπὼν διατριβὰς ἐνθάδε νῦν διατρίβεις περὶ τὴν τοῦ βασιλέως στοάν;](http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=27701)
 
-The dependency tree obscures the original order of the words:
+The dependency tree display obscures the original order of the words:
 
 ![](images/euthyphro-agnt.1.png)
+
+## PROIEL (native format)
+
+![](images/matt.1.20.proiel.png)
 
 # Constituent structure
 
