@@ -1,4 +1,4 @@
-We are currently evaluating treebanks and treebank models for the Greek New Testament, looking for the best way to create and maintain a set of treebanks. We are using this page to catalog issues that we identify in displaying and querying syntactic constructs, comparing solutions taken by existing treebanks.  
+We are currently evaluating treebanks and treebank models for the Greek New Testament, looking for the best way to create and maintain a set of treebanks. We are using this page to catalog issues that we identify in displaying and querying syntactic constructs, comparing solutions taken by existing treebanks.
 
 # Simple sentences that should be simple
 
@@ -17,6 +17,8 @@ We are currently evaluating treebanks and treebank models for the Greek New Test
 # Ellipsis
 
 # Coordination
+
+See [https://jktauber.com/2017/05/24/comparing-analyses-herodotus/](https://jktauber.com/2017/05/24/comparing-analyses-herodotus/).
 
 # Word order
 
