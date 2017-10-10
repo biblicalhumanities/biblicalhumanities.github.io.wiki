@@ -22,7 +22,7 @@ At least one representation must describe the syntax while presenting the text i
 
 Consider the following sentence in AGNT:
 
-[τί νεώτερον , ὦ Σώκρατες , γέγονεν , ὅτι σὺ τὰς ἐν Λυκείῳ καταλιπὼν διατριβὰς ἐνθάδε νῦν διατρίβεις περὶ τὴν τοῦ βασιλέως στοάν;](http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=27598)
+[τί νεώτερον , ὦ Σώκρατες , γέγονεν , ὅτι σὺ τὰς ἐν Λυκείῳ καταλιπὼν διατριβὰς ἐνθάδε νῦν διατρίβεις περὶ τὴν τοῦ βασιλέως στοάν;](http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=27701)
 
 The dependency tree obscures the original order of the words:
 
