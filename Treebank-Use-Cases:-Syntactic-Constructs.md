@@ -14,6 +14,16 @@ We want our syntax trees to satisfy the following requirements:
 - Suitable for displays that are useful for Bible translation environments, such as interlinear display
 - Suitable for annotation tools
 
+# Syntax Trees we are Comparing
+
+The syntax trees found in this document come from the following sources:
+
+- [Cascadia Syntax Graphs](https://www.logos.com/resources/CSGNT/cascadia-syntax-graphs-of-the-new-testament) (as shipped with Logos)
+- [Lowfat Syntax Trees](http://ibiblio.org/bgreek/resources/syntax-trees/reader/)
+- [PROIEL](http://foni.uio.no:3000/sources/1)
+- [Syntacticus](http://syntacticus.org/) - based on PROIEL
+- [Treedown](http://jonathanrobie.biblicalhumanities.org/blog/2017/05/12/lowfat-treebanks-visualizing/)
+
 # Word order
 
 At least one representation must describe the syntax while presenting the text in sentence order for both queries and display.  Note that some of the most popular treebanks do not have this property.
