@@ -29,9 +29,9 @@ The syntax trees found in this document come from the following sources:
 
 At least one representation must describe the syntax while presenting the text in sentence order for both queries and display.  Note that some of the most popular treebanks do not have this property.
 
-## AGNT Dependency Trees
+## Ancient Greek and Latin Dependency Treebank
 
-Consider the following sentence in AGNT:
+Consider the following sentence:
 
 [τί νεώτερον , ὦ Σώκρατες , γέγονεν , ὅτι σὺ τὰς ἐν Λυκείῳ καταλιπὼν διατριβὰς ἐνθάδε νῦν διατρίβεις περὶ τὴν τοῦ βασιλέως στοάν;](http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=27701)
 
