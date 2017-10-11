@@ -39,6 +39,14 @@ The dependency tree display obscures the original order of the words:
 
 ![](images/euthyphro-agnt.1.png)
 
+## Cascadia
+
+![](images/matt.1.20.cascadia.png)
+
+## Lowfat
+
+![](images/matt.1.20.lowfat.png)
+
 ## PROIEL (native format)
 
 The native PROIEL display also obscures the original order of the words:
@@ -46,6 +54,10 @@ The native PROIEL display also obscures the original order of the words:
 [τὸ γὰρ ἐν αὐτῇ γεννηθὲν ἐκ πνεύματός ἐστιν ἁγίου·](http://foni.uio.no:3000/sentences/47628)
 
 ![](images/matt.1.20.proiel.png)
+
+## Syntacticus
+
+![](images/matt.1.20.syntacticus.png)
 
 # Constituent structure
 
