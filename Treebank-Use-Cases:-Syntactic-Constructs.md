@@ -53,6 +53,14 @@ PROIEL also exports its data as Universal Dependency trees, which are presumably
 
 ![](images/matt.1.20.syntacticus.png)
 
+Here is the same sentence displayed in Arborator using the CONLL representation of PROIEL:
+
+![](images/matt.1.20.arborator.png)
+
+## Treedown
+
+![](images/matt.1.20.td.png)
+
 # Word order
 
 At least one representation must describe the syntax while presenting the text in sentence order for both queries and display.  Note that some of the most popular treebanks do not have this property.
