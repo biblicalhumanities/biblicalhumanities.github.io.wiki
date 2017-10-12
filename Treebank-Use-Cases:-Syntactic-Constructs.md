@@ -25,13 +25,11 @@ The syntax trees found in this document come from the following sources:
 - [Syntacticus](http://syntacticus.org/) - based on PROIEL
 - [Treedown](http://jonathanrobie.biblicalhumanities.org/blog/2017/05/12/lowfat-treebanks-visualizing/)
 
+We will now compare them with a simple example - all but the first are illustrated with the same sentence, which is not available in the current Ancient Greek and Latin Dependency Treebank.
+
 ## Ancient Greek and Latin Dependency Treebank
 
-Consider the following sentence:
-
 [τί νεώτερον , ὦ Σώκρατες , γέγονεν , ὅτι σὺ τὰς ἐν Λυκείῳ καταλιπὼν διατριβὰς ἐνθάδε νῦν διατρίβεις περὶ τὴν τοῦ βασιλέως στοάν;](http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=27701)
-
-The dependency tree display obscures the original order of the words:
 
 ![](images/euthyphro-agnt.1.png)
 
