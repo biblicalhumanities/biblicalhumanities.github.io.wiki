@@ -45,13 +45,13 @@ The dependency tree display obscures the original order of the words:
 
 ## PROIEL (native format)
 
-The native PROIEL display also obscures the original order of the words:
-
 [τὸ γὰρ ἐν αὐτῇ γεννηθὲν ἐκ πνεύματός ἐστιν ἁγίου·](http://foni.uio.no:3000/sentences/47628)
 
 ![](images/matt.1.20.proiel.png)
 
 ## Syntacticus
+
+PROIEL also exports its data as Universal Dependency trees, which are presumably used by Syntacticus:
 
 ![](images/matt.1.20.syntacticus.png)
 
