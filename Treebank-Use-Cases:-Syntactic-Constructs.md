@@ -25,13 +25,11 @@ The syntax trees found in this document come from the following sources:
 - [Syntacticus](http://syntacticus.org/) - based on PROIEL
 - [Treedown](http://jonathanrobie.biblicalhumanities.org/blog/2017/05/12/lowfat-treebanks-visualizing/)
 
+We will now compare them with a simple example - all but the first are illustrated with the same sentence, which is not available in the current Ancient Greek and Latin Dependency Treebank.
+
 ## Ancient Greek and Latin Dependency Treebank
 
-Consider the following sentence:
-
 [τί νεώτερον , ὦ Σώκρατες , γέγονεν , ὅτι σὺ τὰς ἐν Λυκείῳ καταλιπὼν διατριβὰς ἐνθάδε νῦν διατρίβεις περὶ τὴν τοῦ βασιλέως στοάν;](http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=27701)
-
-The dependency tree display obscures the original order of the words:
 
 ![](images/euthyphro-agnt.1.png)
 
@@ -54,6 +52,14 @@ The dependency tree display obscures the original order of the words:
 PROIEL also exports its data as Universal Dependency trees, which are presumably used by Syntacticus:
 
 ![](images/matt.1.20.syntacticus.png)
+
+Here is the same sentence displayed in Arborator using the CONLL representation of PROIEL:
+
+![](images/matt.1.20.arborator.png)
+
+## Treedown
+
+![](images/matt.1.20.td.png)
 
 # Word order
 
