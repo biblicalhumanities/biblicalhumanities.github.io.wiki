@@ -25,10 +25,6 @@ The syntax trees found in this document come from the following sources:
 - [Syntacticus](http://syntacticus.org/) - based on PROIEL
 - [Treedown](http://jonathanrobie.biblicalhumanities.org/blog/2017/05/12/lowfat-treebanks-visualizing/)
 
-# Word order
-
-At least one representation must describe the syntax while presenting the text in sentence order for both queries and display.  Note that some of the most popular treebanks do not have this property.
-
 ## Ancient Greek and Latin Dependency Treebank
 
 Consider the following sentence:
@@ -58,6 +54,10 @@ The native PROIEL display also obscures the original order of the words:
 ## Syntacticus
 
 ![](images/matt.1.20.syntacticus.png)
+
+# Word order
+
+At least one representation must describe the syntax while presenting the text in sentence order for both queries and display.  Note that some of the most popular treebanks do not have this property.
 
 # Constituent structure
 
