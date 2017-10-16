@@ -67,7 +67,7 @@ At least one representation must describe the syntax while presenting the text i
 
 # Constituent structure
 
-At least one representation must correction describe the relationships among constituents in a way that is directly accessible to queries (without using recursive algorithms).  If more than one representation is needed, all representations should be created from the same source.
+At least one representation must correctly describe the relationships among constituents in a way that is directly accessible to queries (without using recursive algorithms).  If more than one representation is needed, all representations should be created from the same source.
 
 # Annotation
 
@@ -85,7 +85,7 @@ Matt 1:20 τὸ γὰρ ἐν αὐτῇ γεννηθὲν ἐκ πνεύματ�
 
 Mark.8.5 καὶ ἠρώτα αὐτούς· πόσους ἔχετε ἄρτους; οἱ δὲ εἶπαν· ἑπτά.
 
-Mark.11.3 καὶ ἐάν τις ὑμῖν εἴπῃ Τί ποιεῖτε τοῦτο; εἴπατε Ὁ Κύριος αὐτοῦ χρείαν ἔχει, καὶ εὐθὺς αὐτὸν ἀποστέλλει πάλιν ὧδε.
+Mark.11.3 καὶ ἐάν τις ὑμῖν εἴπῃ Τί ποιεῖτε τοῦτο; εἴπατε Ὁ Κύριος αὐτοῦ χρείαν ἔχει, καὶ εὐθὺς αὐτὸν ἀποστέλλει πάλιν ὧδε.
 
 # Articles that govern more than one nominal
 
