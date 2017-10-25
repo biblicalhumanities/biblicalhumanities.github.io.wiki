@@ -33,6 +33,10 @@ We will now compare them with a simple example - all but the first are illustrat
 
 ![](images/euthyphro-agnt.1.png)
 
+## Accordance
+
+![](images/matt.1.20.accordance.png)
+
 ## Cascadia
 
 ![](images/matt.1.20.cascadia.png)
