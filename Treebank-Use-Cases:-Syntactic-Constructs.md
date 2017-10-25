@@ -19,6 +19,7 @@ We want our syntax trees to satisfy the following requirements:
 The syntax trees found in this document come from the following sources:
 
 - [Ancient Greek and Latin Dependency Treebank](https://perseusdl.github.io/treebank_data/)
+- [Accordance GNT Syntax](https://www.accordancebible.com/store/details/?pid=GNT28-T.syntax)
 - [Cascadia Syntax Graphs](https://www.logos.com/resources/CSGNT/cascadia-syntax-graphs-of-the-new-testament) (as shipped with Logos)
 - [Lowfat Syntax Trees](http://ibiblio.org/bgreek/resources/syntax-trees/reader/)
 - [PROIEL](http://foni.uio.no:3000/sources/1)
