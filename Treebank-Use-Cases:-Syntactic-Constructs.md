@@ -18,7 +18,7 @@ We want our syntax trees to satisfy the following requirements:
 
 # Word order
 
-At least one representation must describe the syntax while presenting the text in sentence order for both queries and display.  Note that some of the most popular treebanks do not have this property.
+At least one representation must describe the syntax while presenting the text in sentence order for both queries and display.  Note that some of the most popular treebanks do not have this property, which is in tension with the next requirement.  See [Nine Kinds of Ancient Greek Treebanks](http://jonathanrobie.biblicalhumanities.org/blog/2017/12/20/treebanks-for-ancient-greek/) for one example of this tension.
 
 # Constituent structure
 
@@ -63,4 +63,3 @@ See [https://jktauber.com/2017/05/24/comparing-analyses-herodotus/](https://jkta
 # Relative Clauses
 
 # Adjuncts (time, manner, purpose, place, etc.)
-
