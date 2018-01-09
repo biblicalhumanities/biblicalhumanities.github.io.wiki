@@ -46,6 +46,8 @@ Mark.11.3 καὶ ἐάν τις ὑμῖν εἴπῃ Τί ποιεῖτε το
 
 Acts 4:18 καὶ καλέσαντες αὐτοὺς παρήγγειλαν τὸ καθόλου μὴ φθέγγεσθαι μηδὲ διδάσκειν ἐπὶ τῷ ὀνόματι τοῦ Ἰησοῦ.
 
+# Scope of Negation
+
 # Participles:  Supplemental
 
 # Participles: Circumstantial
