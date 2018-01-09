@@ -38,14 +38,18 @@ Matt 1:20 τὸ γὰρ ἐν αὐτῇ γεννηθὲν ἐκ πνεύματ�
 
 Words, sentences, references, and intermediate structures must be able to carry IDs that can be used for annotations.  All of the treebanks we have looked at have this property.
 
-# Simple sentences should be simple
+# Complexity and Length
+
+Both queries and displays should scale gracefully with complexity, representing simple things simply and complex things gracefully.
+
+## Simple sentences should be simple
 
 A few simple sentences for comparison:
 
 - John 11:35  ἐδάκρυσεν ὁ Ἰησοῦς
 - John 1:1  Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος.
 
-# Complex sentences should still be readable
+## Complex sentences should still be readable
 
 Complex and long sentences should still be readable without erupting into total chaos or scrolling off the page.
 
