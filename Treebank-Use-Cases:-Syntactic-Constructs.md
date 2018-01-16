@@ -38,6 +38,8 @@ Matt 1:20 τὸ γὰρ ἐν αὐτῇ γεννηθὲν ἐκ πνεύματ�
 
 Words, sentences, references, and intermediate structures must be able to carry IDs that can be used for annotations.  All of the treebanks we have looked at have this property.
 
+We need a way to add notes to explain aspects of syntax that are not obvious, like Zerwick's parsing guide does when it points to his intermediate grammar.  See https://github.com/biblicalhumanities/Nestle1904/issues/11 for an example where this kind of annotation would be helpful.
+
 # Complexity and Length
 
 Both queries and displays should scale gracefully with complexity, representing simple things simply and complex things gracefully.
