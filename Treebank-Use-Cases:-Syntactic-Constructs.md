@@ -38,7 +38,7 @@ Matt 1:20 τὸ γὰρ ἐν αὐτῇ γεννηθὲν ἐκ πνεύματ�
 
 Words, sentences, references, and intermediate structures must be able to carry IDs that can be used for annotations.  All of the treebanks we have looked at have this property.
 
-We need a way to add notes to explain aspects of syntax that are not obvious, like Zerwick's parsing guide does when it points to his intermediate grammar.  See https://github.com/biblicalhumanities/Nestle1904/issues/11 for an example where this kind of annotation would be helpful.
+We need a way to add notes to explain aspects of syntax that are not obvious, like Zerwick's parsing guide does when it points to his intermediate grammar. If the information found in the tree and the morphology is not sufficient to understand the construct, an annotation should provide the additional information. See https://github.com/biblicalhumanities/Nestle1904/issues/11 for an example where this kind of annotation would be helpful.
 
 # Complexity and Length
 
